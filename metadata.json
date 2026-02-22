@@ -1,0 +1,7 @@
+{
+  "name": "Talk to KeshabAnand Guru",
+  "description": "An AI-powered virtual Hindu astrologer that converses with users in pure Nepali, providing astrology-based answers based on their date of birth.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
